@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/sandhyas6515/Leetcode/tree/master/0500-keyboard-row) |
 | [0525-contiguous-array](https://github.com/sandhyas6515/Leetcode/tree/master/0525-contiguous-array) |
 | [1122-relative-sort-array](https://github.com/sandhyas6515/Leetcode/tree/master/1122-relative-sort-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/sandhyas6515/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/sandhyas6515/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sandhyas6515/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sandhyas6515/Leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1267-count-servers-that-communicate](https://github.com/sandhyas6515/Leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sandhyas6515/Leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/sandhyas6515/Leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1357-apply-discount-every-n-orders](https://github.com/sandhyas6515/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sandhyas6515/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sandhyas6515/Leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/sandhyas6515/Leetcode/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -612,4 +614,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sandhyas6515/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/sandhyas6515/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
